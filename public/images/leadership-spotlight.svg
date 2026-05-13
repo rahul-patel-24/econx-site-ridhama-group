@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 700" fill="none" role="img" aria-labelledby="t d" preserveAspectRatio="xMidYMid slice">
+  <title id="t">Leadership portrait illustration</title>
+  <desc id="d">Stylized professional portrait placeholder in brand tonesreplace with a photograph if desired.</desc>
+  <defs>
+    <linearGradient id="g" x1="80" y1="40" x2="480" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaf3ff"/>
+      <stop offset="0.45" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#e8f5f0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="200" y1="120" x2="420" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0755b8" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0f9f6e" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="560" height="700" rx="36" fill="url(#g)"/>
+  <ellipse cx="280" cy="620" rx="220" ry="48" fill="#0755b8" opacity="0.06"/>
+  <circle cx="280" cy="260" r="118" fill="url(#accent)" filter="url(#s)"/>
+  <path fill="#102033" opacity="0.08" d="M280 168c-52 0-94 42-94 94v12c0 52 42 94 94 94s94-42 94-94v-12c0-52-42-94-94-94z"/>
+  <path fill="#0755b8" opacity="0.35" d="M196 310c0-46 38-84 84-84s84 38 84 84v36c0 38-30 68-68 68h-32c-38 0-68-30-68-68v-36z"/>
+  <path fill="#102033" opacity="0.55" d="M220 352c18 42 52 68 60 68s42-26 60-68c-8-52-38-88-60-88s-52 36-60 88z"/>
+  <path stroke="#0755b8" stroke-width="3" stroke-linecap="round" opacity="0.35" d="M200 420c24 36 52 54 80 54s56-18 80-54"/>
+  <path fill="#0755b8" opacity="0.2" d="M160 440c0-8 8-14 18-14h204c10 0 18 6 18 14v120c0 22-18 40-40 40H200c-22 0-40-18-40-40V440z"/>
+  <path fill="#0f9f6e" opacity="0.15" d="M175 455l45 118h120l45-118c-30 22-68 34-105 34s-75-12-105-34z"/>
+</svg>
